@@ -1,3 +1,11 @@
+# 注释添加日志
+  - 2025.11.10 完成平均教师模型、目标级特征对比部分代码注释
+  - 2025.11.10 服务器网络偶尔出现不稳定状况 计划把代码全部完成github上传
+
+
+
+
+
 # CMT: Contrastive Mean Teacher for Domain Adaptive Object Detectors
 
 This is the official PyTorch implementation of our *CVPR 2023* paper:
